@@ -1,0 +1,1 @@
+MasterMail Magic UI demo. Replaced MailList, MailModal, Composer action with Magic-style components using Framer Motion. Run: npm install && npm run dev
