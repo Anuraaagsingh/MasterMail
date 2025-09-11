@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mm-primary: #7c3aed;
+}
+
+.magic-accent {
+  background: linear-gradient(90deg, var(--mm-primary), #6d28d9);
+}
+
+html, body, #root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
