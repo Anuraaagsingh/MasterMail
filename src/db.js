@@ -1,1 +1,0 @@
-import Dexie from 'dexie'; export const db=new Dexie('mastermailDB'); db.version(1).stores({ emails:'++id,sender,email,subject,time,unread,starred,tags,status,scheduledAt,reminderAt', templates:'++id,name,body', settings:'key' });
